@@ -45,10 +45,12 @@
             this.btnRetornarPlaneta = new System.Windows.Forms.Button();
             this.btnMudarPlaneta = new System.Windows.Forms.Button();
             this.cmbPlanetas = new System.Windows.Forms.ComboBox();
+            this.picboxTerra = new System.Windows.Forms.PictureBox();
             this.grbInformacoes.SuspendLayout();
             this.grbTripulantes.SuspendLayout();
             this.grbAbduzidos.SuspendLayout();
             this.grbPlaneta.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picboxTerra)).BeginInit();
             this.SuspendLayout();
             // 
             // grbInformacoes
@@ -143,6 +145,7 @@
             this.btnRemoverTripulante.TabIndex = 1;
             this.btnRemoverTripulante.Text = "Remover";
             this.btnRemoverTripulante.UseVisualStyleBackColor = true;
+            this.btnRemoverTripulante.Click += new System.EventHandler(this.btnRemoverTripulante_Click);
             // 
             // btnAddTripulante
             // 
@@ -174,6 +177,7 @@
             this.btnRemoverAbduzido.TabIndex = 1;
             this.btnRemoverAbduzido.Text = "Remover";
             this.btnRemoverAbduzido.UseVisualStyleBackColor = true;
+            this.btnRemoverAbduzido.Click += new System.EventHandler(this.btnRemoverAbduzido_Click);
             // 
             // AdicionarAbduzido
             // 
@@ -183,6 +187,7 @@
             this.AdicionarAbduzido.TabIndex = 0;
             this.AdicionarAbduzido.Text = "Adicionar";
             this.AdicionarAbduzido.UseVisualStyleBackColor = true;
+            this.AdicionarAbduzido.Click += new System.EventHandler(this.AdicionarAbduzido_Click);
             // 
             // grbPlaneta
             // 
@@ -205,6 +210,7 @@
             this.btnRetornarPlaneta.TabIndex = 2;
             this.btnRetornarPlaneta.Text = "Retornar";
             this.btnRetornarPlaneta.UseVisualStyleBackColor = true;
+            this.btnRetornarPlaneta.Click += new System.EventHandler(this.btnRetornarPlaneta_Click);
             // 
             // btnMudarPlaneta
             // 
@@ -214,6 +220,7 @@
             this.btnMudarPlaneta.TabIndex = 1;
             this.btnMudarPlaneta.Text = "Mudar de Planeta";
             this.btnMudarPlaneta.UseVisualStyleBackColor = true;
+            this.btnMudarPlaneta.Click += new System.EventHandler(this.btnMudarPlaneta_Click);
             // 
             // cmbPlanetas
             // 
@@ -224,12 +231,21 @@
             this.cmbPlanetas.Size = new System.Drawing.Size(163, 31);
             this.cmbPlanetas.TabIndex = 0;
             // 
+            // picboxTerra
+            // 
+            this.picboxTerra.Location = new System.Drawing.Point(513, 244);
+            this.picboxTerra.Name = "picboxTerra";
+            this.picboxTerra.Size = new System.Drawing.Size(275, 194);
+            this.picboxTerra.TabIndex = 4;
+            this.picboxTerra.TabStop = false;
+            // 
             // Gerenciador
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(123)))), ((int)(((byte)(148)))), ((int)(((byte)(181)))));
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.picboxTerra);
             this.Controls.Add(this.grbPlaneta);
             this.Controls.Add(this.grbAbduzidos);
             this.Controls.Add(this.grbTripulantes);
@@ -244,6 +260,7 @@
             this.grbTripulantes.ResumeLayout(false);
             this.grbAbduzidos.ResumeLayout(false);
             this.grbPlaneta.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.picboxTerra)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -267,5 +284,6 @@
         private System.Windows.Forms.Button btnRetornarPlaneta;
         private System.Windows.Forms.Button btnMudarPlaneta;
         private System.Windows.Forms.Label lblPlaneta;
+        private System.Windows.Forms.PictureBox picboxTerra;
     }
 }
